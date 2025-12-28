@@ -1,0 +1,7 @@
+{
+  "name": "gestion-eventos-fixed",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
